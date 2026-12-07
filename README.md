@@ -28,21 +28,15 @@ O servidor de desenvolvimento sobe em [http://127.0.0.1:3847](http://127.0.0.1:3
 
 ## Texto para o LinkedIn
 
-Vi o sketchpad do EpICL e fiz um caderno no mesmo espírito.
+Construí a Fresta, um caderno epistêmico.
 
-O paper de Sacha Braun, com Michael Jordan, Francis Bach e David Holzmüller, apresenta um modelo tabular que devolve a posterior da função. A partir dela dá para separar a incerteza que mais dados apagariam do ruído do próprio y, e ver como previsões em linhas diferentes se movem juntas.
+Você desenha pontos ou gera uma curva. Um processo t de Student devolve, na hora, a posterior da função. A faixa roxa é o que mais dados apagariam. A faixa tracejada é um y novo, com o ruído. Abre um buraco com a borracha e a faixa da função abre ali.
 
-A Fresta é essa ideia em uma dimensão, para desenhar. Você gera uma curva ou rabisca pontos, abre um buraco com a borracha, e a faixa da função abre no vazio. Onde já há pontos, ela fecha e sobra o ruído. O modelo treinado, os pesos e o BeyondArena continuam sendo do paper.
+No desenho dá para ver onde rotular o próximo ponto, o intervalo de uma média de leituras vizinhas e a variância que fica mesmo com a curva já certa.
 
-Três leituras do trabalho deles, visíveis no caderno:
-
-- o próximo ponto que vale rotular é onde a função ainda se mexe;
-- a média de leituras vizinhas carrega a dependência entre os pontos;
-- o risco de Bayes aparece como a variância que permanece com a curva já certa.
+A Fresta parte do EpICL, de Sacha Braun, Michael Jordan, Francis Bach e David Holzmüller.
 
 App: https://fresta.apps.grok.bot
 Paper: https://arxiv.org/abs/2612.04473
-O sketchpad deles: https://huggingface.co/spaces/PotoSacho/epistemic-sketchpad
-Código e pesos: https://github.com/ElSacho/EpICL
 
 #MachineLearning #Incerteza #BayesianInference #TabularData
