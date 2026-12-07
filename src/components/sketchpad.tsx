@@ -472,13 +472,12 @@ export function Sketchpad() {
 
       <footer className="mx-auto max-w-3xl px-4 py-8 text-sm leading-relaxed text-[#5e574c] sm:px-6">
         <p>
-          A Fresta ajusta, na hora, um processo t de Student heterocedástico aos pontos da tela.
-          É o objeto clássico que a cabeça do{" "}
+          A Fresta é um caderno em uma dimensão inspirado no sketchpad do{" "}
           <a className="underline decoration-[#c8bfb0] underline-offset-2" href="https://arxiv.org/abs/2612.04473">
             EpICL
-          </a>{" "}
-          emite em um passe, para uma tabela inteira. Os pesos e o benchmark são do paper — aqui a
-          separação fica visível em uma dimensão, com o dedo.
+          </a>
+          {". "}
+          O modelo treinado, os pesos e o benchmark são do paper. Aqui o ajuste roda na hora, nos pontos que você desenha.
         </p>
         <p className="mt-2">
           <a className="underline decoration-[#c8bfb0] underline-offset-2" href="https://arxiv.org/abs/2612.04473">

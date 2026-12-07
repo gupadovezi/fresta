@@ -48,7 +48,7 @@ export function narrate(fit: FitOk, xs: number[], truth: Spec | null): Story {
   }
   if (truth && truth.family !== "gauss") {
     notes.push(
-      "Estes pontos não são gaussianos. A posterior daqui é simétrica — no EpICL, um warp por linha entortaria a margem.",
+      "Estes pontos não são gaussianos. A margem daqui fica simétrica; o EpICL entorta essa margem com um warp por linha.",
     );
   }
 

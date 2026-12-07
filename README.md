@@ -6,7 +6,7 @@ A faixa roxa é o que o modelo não sabe sobre a função: incerteza **epistêmi
 
 ![A Fresta com um buraco nos dados. A faixa roxa abre no vazio, e o ruído cresce para a direita.](public/caderno.png)
 
-Isto não é o [EpICL](https://arxiv.org/abs/2612.04473). É o objeto clássico que a cabeça do EpICL emite em um passe para uma tabela inteira — aqui em uma dimensão, ajustado na hora, para a separação ficar visível. Os pesos e o benchmark BeyondArena são do paper de Braun, Jordan, Bach e Holzmüller (2026). O sketchpad deles, com o modelo treinado, está em [huggingface.co/spaces/PotoSacho/epistemic-sketchpad](https://huggingface.co/spaces/PotoSacho/epistemic-sketchpad).
+Inspirado no sketchpad do [EpICL](https://arxiv.org/abs/2612.04473), de Braun, Jordan, Bach e Holzmüller (2026). O modelo treinado, os pesos e o BeyondArena são do paper. A Fresta é um caderno em uma dimensão, no mesmo espírito, para desenhar a separação na hora. O sketchpad deles está em [huggingface.co/spaces/PotoSacho/epistemic-sketchpad](https://huggingface.co/spaces/PotoSacho/epistemic-sketchpad).
 
 ## Como usar
 
@@ -28,21 +28,21 @@ O servidor de desenvolvimento sobe em [http://127.0.0.1:3847](http://127.0.0.1:3
 
 ## Texto para o LinkedIn
 
-Vi o EpICL esta semana e fui fazer a conta na mão.
+Vi o sketchpad do EpICL e fiz um caderno no mesmo espírito.
 
-O paper do Sacha Braun, com Michael Jordan, Francis Bach e David Holzmüller, aponta um furo nos modelos tabulares de fundação. TabPFN, TabICL e Kumo devolvem a média da posterior. Não devolvem a posterior. Sem ela, o modelo não separa o que mais dados apagariam do ruído do próprio y — e trata cada linha como se não dependesse das outras.
+O paper de Sacha Braun, com Michael Jordan, Francis Bach e David Holzmüller, apresenta um modelo tabular que devolve a posterior da função. A partir dela dá para separar a incerteza que mais dados apagariam do ruído do próprio y, e ver como previsões em linhas diferentes se movem juntas.
 
-O EpICL devolve essa posterior: um processo t de Student condicionado nos dados, com o corte entre incerteza epistêmica e aleatória.
+A Fresta é essa ideia em uma dimensão, para desenhar. Você gera uma curva ou rabisca pontos, abre um buraco com a borracha, e a faixa da função abre no vazio. Onde já há pontos, ela fecha e sobra o ruído. O modelo treinado, os pesos e o BeyondArena continuam sendo do paper.
 
-Eu não retreinei o modelo deles. Os pesos e o resultado no BeyondArena são deles. Escrevi a Fresta, um caderno em uma dimensão, para ver o corte acontecer. Você desenha ou gera uma curva, abre um buraco com a borracha, e a faixa da função abre no vazio. Onde já há pontos, ela fecha e sobra o ruído.
+Três leituras do trabalho deles, visíveis no caderno:
 
-Três leituras que o paper leva a sério, e que dá para ver no caderno:
+- o próximo ponto que vale rotular é onde a função ainda se mexe;
+- a média de leituras vizinhas carrega a dependência entre os pontos;
+- o risco de Bayes aparece como a variância que permanece com a curva já certa.
 
-- o próximo ponto que vale rotular é onde a função ainda se mexe, não onde o y treme;
-- a média de leituras vizinhas tem um intervalo mais largo do que a conta de erros independentes, porque a função erra junto;
-- o risco de Bayes aparece como a variância que não sai, mesmo com a curva já certa.
-
+App: https://fresta.apps.grok.bot
 Paper: https://arxiv.org/abs/2612.04473
-O sketchpad deles, com o KumoS-Epi: https://huggingface.co/spaces/PotoSacho/epistemic-sketchpad
+O sketchpad deles: https://huggingface.co/spaces/PotoSacho/epistemic-sketchpad
+Código e pesos: https://github.com/ElSacho/EpICL
 
 #MachineLearning #Incerteza #BayesianInference #TabularData
