@@ -2,6 +2,8 @@
 
 Caderno epistêmico. Você desenha pontos — ou gera uma curva — e um processo *t* de Student heterocedástico devolve, na hora, a posterior da função.
 
+O caderno está no ar em [fresta.apps.grok.bot](https://fresta.apps.grok.bot).
+
 A faixa roxa é o que o modelo não sabe sobre a função: incerteza **epistêmica**, que mais dados apagam. A faixa tracejada é um *y* novo, com o ruído junto. Embaixo, σ_e e σ_a se separam. Dá para abrir um buraco com a borracha e ver a faixa roxa abrir exatamente ali.
 
 ![A Fresta com um buraco nos dados. A faixa roxa abre no vazio, e o ruído cresce para a direita.](public/caderno.png)
@@ -37,6 +39,7 @@ No desenho dá para ver onde rotular o próximo ponto, o intervalo de uma média
 A Fresta parte do EpICL, de Sacha Braun, Michael Jordan, Francis Bach e David Holzmüller.
 
 App: https://fresta.apps.grok.bot
+Código: https://github.com/gupadovezi/fresta
 Paper: https://arxiv.org/abs/2612.04473
 
 #MachineLearning #Incerteza #BayesianInference #TabularData
